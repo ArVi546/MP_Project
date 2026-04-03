@@ -1,0 +1,16 @@
+QPushButton {
+    border: none;
+    margin: 0;
+    padding: 0;
+    outline: 0;
+}
+QPushButton:focus {
+    border: none;
+    outline: 0;
+}
+
+QPushButton:pressed {
+    border: none;
+    outline: 0;
+}
+                                        
